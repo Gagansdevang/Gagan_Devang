@@ -1,8 +1,6 @@
-# Problem-3.py
-
 def generate_series_v2(a: int):
     series = []
-    for i in range(1, a + 1, 2):  # only odd numbers <= a
+    for i in range(1, a + 1, 2): 
         series.append(i)
     return series
 

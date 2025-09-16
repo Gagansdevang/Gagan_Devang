@@ -1,5 +1,3 @@
-# Problem-1.py
-
 class Calculator:
     def __init__(self, a: float, b: float):
         self.a = a
@@ -19,7 +17,6 @@ class Calculator:
         else:
             return "Invalid operation"
 
-# Example usage:
 if __name__ == "__main__":
     calc = Calculator(10, 5)
     print("Addition:", calc.operate("add"))

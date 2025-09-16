@@ -1,5 +1,3 @@
-# Problem-4.py
-
 def count_multiples(numbers):
     result = {i: 0 for i in range(1, 10)}
     for n in numbers:
